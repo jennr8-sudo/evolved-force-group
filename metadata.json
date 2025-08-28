@@ -1,0 +1,5 @@
+{
+  "name": "TeamSync Hub",
+  "description": "A project and resource management application designed for small teams, featuring simulated integration with Google Workspace for seamless collaboration on Drive, Docs, Sheets, and Calendar.",
+  "requestFramePermissions": []
+}
